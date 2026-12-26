@@ -1,0 +1,5 @@
+lerobot==0.4.4
+diffusers==0.35.2
+mujoco==3.10.0
+torch==2.9.1
+torchvision==0.24.1

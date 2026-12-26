@@ -1,0 +1,7 @@
+/.cache/
+/datasets/
+/ACT/outputs/
+/Diffusion_Policy/outputs/
+/MUJOCO_LOG.TXT
+__pycache__/
+.pytest_cache/
